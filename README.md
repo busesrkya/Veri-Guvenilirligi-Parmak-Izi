@@ -1,6 +1,20 @@
 # Data Reliability Fingerprint
 
-[Türkçe](#türkçe) · [English](#english)
+**Veri Güvenilirliği Parmak İzi | Context-aware Data Quality Analysis**
+
+[Türkçe](#türkçe) · [English](#english) · [Deney Sonuçları](#deney-sonuçları) · [Experimental Results](#experimental-results)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+### Kısa özet / At a glance
+
+Bir veri setindeki güvenilirlik sorunlarının yalnızca genel oranlara bakılarak anlaşılması zor olabilir. Bu projede 36.216 satırlık sentetik endüstriyel sensör verisini altı ayrı güvenilirlik ölçütüyle inceledim. Makine, vardiya ve zaman bazında değişimleri raporlayan bir Streamlit arayüzü geliştirdim. Kontrollü veri bozulmasının sınıflandırma modellerine etkisini incelemek için deney altyapısı da oluşturdum; yerel DLL kısıtlaması nedeniyle sayısal ML sonuçları üretilemedi.
+
+This project analyzes 36,216 synthetic industrial sensor records using six reliability dimensions, with machine-, shift- and time-based reports in Streamlit. It also includes a machine-learning experiment pipeline; numerical ML results could not be produced because of a local DLL restriction.
+
+| Veri / Data | Ölçütler / Dimensions | Çıktı / Output |
+| --- | --- | --- |
+| 36,216 synthetic records | 6 reliability dimensions | Context and time reports |
 
 ---
 
