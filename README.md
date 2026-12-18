@@ -16,6 +16,30 @@ This project analyzes 36,216 synthetic industrial sensor records using six relia
 | --- | --- | --- |
 | 36,216 synthetic records | 6 reliability dimensions | Context and time reports |
 
+
+### Altı ölçüt, tek profil / Six dimensions, one profile
+
+```mermaid
+flowchart TD
+    A["Synthetic sensor records / Sensör verisi"]:::input --> B["Reliability analysis / Güvenilirlik analizi"]:::process
+    B --> C["Completeness / Tamlık"]:::process
+    B --> D["Validity / Geçerlilik"]:::process
+    B --> E["Consistency / Tutarlılık"]:::process
+    B --> F["Uniqueness / Benzersizlik"]:::process
+    B --> G["Context stability / Bağlamsal kararlılık"]:::process
+    B --> H["Temporal stability / Zamansal kararlılık"]:::process
+    C & D & E & F & G & H --> I["Fingerprint / Güvenilirlik parmak izi"]:::result
+    I --> J["Streamlit reports / Raporlar"]:::result
+    I --> K["SQL Server history schema"]:::store
+
+    classDef input fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e,stroke-width:1.5px
+    classDef process fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e,stroke-width:1.5px
+    classDef result fill:#dcfce7,stroke:#15803d,color:#14532d,stroke-width:1.5px
+    classDef store fill:#fef3c7,stroke:#b45309,color:#78350f,stroke-width:1.5px
+```
+
+Ölçülemeyen bileşenler dışarıda bırakılır; genel skor yalnızca hesaplanabilen ölçütlerin ortalamasıdır. / Unavailable dimensions are excluded; the overall score averages the available components.
+
 ---
 
 # Türkçe
